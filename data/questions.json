@@ -1,0 +1,116 @@
+{
+ "schools": [
+  {
+   "id": "count",
+   "q": "How many schools does India have, and is the number falling?"
+  },
+  {
+   "id": "management",
+   "q": "Who runs India's schools?"
+  },
+  {
+   "id": "closures",
+   "q": "Which primary schools left the register?"
+  },
+  {
+   "id": "location",
+   "q": "Rural or urban: where is the number of schools falling?"
+  },
+  {
+   "id": "medium",
+   "q": "In which Medium of Instruction do schools teach?"
+  }
+ ],
+ "enrolment": [
+  {
+   "id": "total",
+   "q": "How many children are enrolled, and is enrolment falling?"
+  },
+  {
+   "id": "management",
+   "q": "Which Management do children study in?"
+  },
+  {
+   "id": "medium",
+   "q": "In which Medium of Instruction are children taught?"
+  },
+  {
+   "id": "groups",
+   "q": "Which children are in which schools?"
+  },
+  {
+   "id": "cwsn",
+   "q": "Children With Special Needs: how many are recorded, and where do they leave the record?"
+  },
+  {
+   "id": "early",
+   "q": "Early years: do children get pre-school before Class 1?"
+  }
+ ],
+ "teachers": [
+  {
+   "id": "ptr",
+   "q": "Is the Pupil Teacher Ratio falling?"
+  },
+  {
+   "id": "crowded",
+   "q": "Where are Government schools most crowded, and is it getting better?"
+  },
+  {
+   "id": "missing",
+   "q": "How many teachers are missing?"
+  },
+  {
+   "id": "single",
+   "q": "How many schools have only one teacher, or none?"
+  },
+  {
+   "id": "groups",
+   "q": "Do some children get fewer teachers?"
+  }
+ ],
+ "infrastructure": [
+  {
+   "id": "basics",
+   "q": "Have the basics reached every school?"
+  },
+  {
+   "id": "digital",
+   "q": "Are schools online?"
+  },
+  {
+   "id": "cwsn",
+   "q": "Can Children With Special Needs use their school?"
+  },
+  {
+   "id": "management",
+   "q": "Do Government or private schools have more, at the same level?"
+  },
+  {
+   "id": "groups",
+   "q": "Do some children's schools have less?"
+  }
+ ],
+ "progression": [
+  {
+   "id": "dropout",
+   "q": "How many children drop out each year?"
+  },
+  {
+   "id": "classes",
+   "q": "In which class do children leave or repeat?"
+  },
+  {
+   "id": "reach",
+   "q": "How far does a Class 1 child get at current rates?"
+  },
+  {
+   "id": "gender",
+   "q": "Do girls or boys leave more, and which children get least far?"
+  },
+  {
+   "id": "where",
+   "q": "Where is Class 10 dropout highest?"
+  }
+ ]
+}

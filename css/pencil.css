@@ -1,0 +1,218 @@
+/* Pencil theme (trial): white page, black rules, a yellow pencil across the top, everything centred. Loaded after site.css. */
+:root { --ink: #141414; --ink-2: #3a3a3a; --ink-3: #5c5c5c; --rule: #141414; --rule-2: #d9d9d9; --bg-soft: #fff8dc;
+  --head: "Archivo", Arial, sans-serif; --body: "Archivo", Arial, sans-serif; --pencil: #F7C51E; --wrap: 960px; }
+body { font-size: 17px; }
+
+/* the pencil: eraser, ferrule, yellow body, wood, lead */
+.pencil { height: 22px; background: linear-gradient(90deg, #f2a7b5 0 7%, #bdbdbd 7% 10%, var(--pencil) 10% 93%, #e8c99a 93% 98%, #141414 98%); border-bottom: 3px solid #141414; }
+
+/* header: logo centred over a centred nav */
+.nav a { font: 600 13px "IBM Plex Mono", monospace; text-transform: uppercase; letter-spacing: .06em; color: #141414; border-radius: 0; }
+.nav a:hover, .nav a[aria-current="page"] { background: var(--pencil); color: #141414; }
+
+/* opening */
+.opening { padding: 64px 0 40px; text-align: center; }
+.opening h1 { font-family: var(--head); font-weight: 900; color: #141414; margin: 0 auto 20px; max-width: 24ch; letter-spacing: -.03em; }
+.opening p { margin: 0 auto; max-width: 56ch; color: var(--ink-2); font-size: 18px; }
+.pick { margin: 28px auto 0; justify-content: center; background: #fff; border: 3px solid #141414; border-radius: 0; }
+.pick label { color: #141414; }
+.pick-go { color: #141414; text-decoration: underline; text-decoration-color: #c8c8c8; text-decoration-thickness: 4px; }
+
+/* sections: centred heading block, square black-bordered card */
+.section { border-top: 3px solid #141414; padding: 64px 0 56px; text-align: center; }
+.section .kicker, .kicker { display: inline-block; background: var(--pencil); color: #141414 !important; font: 600 12px "IBM Plex Mono", monospace; letter-spacing: .1em; padding: 4px 10px; margin-bottom: 14px; }
+.section h2 { margin: 0 auto 12px; max-width: 34ch; color: #141414; font-weight: 900; letter-spacing: -.02em; }
+.section .lede { margin: 0 auto 28px; max-width: 58ch; }
+.card { text-align: left; border: 3px solid #141414; border-radius: 0; }
+.tabs, .tabs button, .legend button, select, .chips.pick button, .search-dlg, .qnav-btn, .f-link, .next-q { border-radius: 0; }
+.tabs { background: #fff; border: 2px solid #141414; padding: 2px; }
+.tabs button[aria-selected="true"] { background: var(--pencil); color: #141414; outline: 0; }
+.legend button { border: 2px solid #141414; }
+.legend button[aria-pressed="true"] { background: var(--pencil); border-color: #141414; color: #141414; }
+select { border: 2px solid #141414; }
+.more { border: 3px solid #141414; border-radius: 0; color: #141414; background: var(--pencil); font-weight: 700; }
+.more:hover { background: #141414; color: var(--pencil); }
+.land-qs { text-align: center; }
+.land-qs ol { display: inline-block; text-align: left; columns: 2; }
+.land-qs a { color: #141414; text-decoration: underline; text-decoration-color: #c8c8c8; text-decoration-thickness: 3px; text-underline-offset: 3px; }/* footer: who made it (ISignal), the site's tools, then the sources in small type */
+footer { border-top: 3px solid #141414; text-align: left; margin-top: 56px; padding: 0 0 40px; }
+.foot-top { display: flex; align-items: center; flex-wrap: wrap; gap: 14px 32px; padding-top: 24px; padding-bottom: 20px; border-bottom: 1px solid #d9d9d9; }
+.foot-by { display: flex; align-items: center; gap: 16px; }
+.foot-by img { height: 40px; width: auto; display: block; }
+.foot-by span { font: 600 12.5px/1.4 "IBM Plex Mono", monospace; text-transform: uppercase; letter-spacing: .05em; color: #141414; max-width: 20ch; }
+.foot-nav { display: flex; flex-wrap: wrap; gap: 4px 22px; margin-left: auto; }
+.foot-nav a { color: #141414; font-weight: 600; font-size: 15px; text-decoration: none; padding: 2px 0; border-bottom: 2px solid transparent; }
+.foot-nav a:hover { border-bottom-color: var(--pencil); }
+.foot-c { margin: 0; font: 500 12.5px "IBM Plex Mono", monospace; color: #5c5c5c; }
+.foot-notes { padding-top: 16px; }
+footer .foot-notes p { font-size: 12.5px; line-height: 1.55; margin: 5px 0; max-width: 100ch; color: #5c5c5c; }
+@media (max-width: 720px) { .foot-nav { margin-left: 0; width: 100%; } .foot-by img { height: 34px; } }
+@media (max-width: 720px) { .land-qs ol { columns: 1; } }
+@media (max-width: 720px) { .opening { padding-top: 40px; } }
+/* charts: typewriter labels, dashed exercise-book gridlines, heavier ink */
+.chart text, .axis text, .endlabel, .barlabel, .dotlabel, .breaklabel { font-family: "IBM Plex Mono", monospace; }
+.axis text { fill: #3a3a3a; font-size: 11.5px; }
+.gridline { stroke: #c9d6e6; stroke-dasharray: 2 4; }
+.breakline { stroke: #141414; }
+.endlabel { font-weight: 600; }
+.chart path[stroke]:not(.map-area):not([stroke="none"]):not([stroke="#fff"]) { stroke-width: 3px; }
+.map-legend .bin i { border: 1px solid #141414; border-radius: 0; }
+.legend button .sw { height: 4px; border-radius: 0; }
+.chart [fill="#3A4FB0" i] { fill: #1f5fbf; }
+/* topic pages: centred heading blocks, question list as a centred block with left-aligned lines */
+.topic-open .toc { display: inline-block; text-align: left; margin: 28px auto 0; columns: 2; column-gap: 48px; }
+.topic-open .toc a, .toc a { color: #141414; text-decoration: underline; text-decoration-color: #c8c8c8; text-decoration-thickness: 3px; text-underline-offset: 3px; }
+.finding { text-align: center; border-top: 3px solid #141414; }
+.finding h2 { margin-left: auto; margin-right: auto; max-width: 36ch; color: #141414; font-weight: 900; letter-spacing: -.02em; }
+.finding .ftext { margin: 0 auto; }
+.finding .ftext p { margin-left: auto; margin-right: auto; }
+.finding .card { text-align: left; }
+.next-q { margin-left: auto; margin-right: auto; text-align: left; border: 3px solid #141414; border-radius: 0; }
+.qnav-btn, .qnav-btn b, .placebar .qn-k, .nq-k, .qn-k, .sr-k { color: #141414 !important; }
+.qnav-btn { border: 2px solid #141414; }
+.next-topic { text-align: center; border-top: 3px solid #141414; }
+@media (max-width: 720px) { .topic-open .toc { columns: 1; } }
+.f-link { border: 2px solid #141414; border-radius: 0; text-align: left; }
+.f-link:hover { background: var(--pencil); }
+.next-q { background: #fff; }
+.next-q:hover, .next-q:focus-visible { background: var(--pencil); border-color: #141414; }
+.nq-q, .f-link, .f-link * { color: #141414; }
+.nq-q::after { color: #141414; }
+:root { --navy: #141414; --orange: #c62f25; }
+.next-topic { background: #141414; }
+.next-topic a { align-items: center; text-align: center; color: #fff; }
+.next-topic .kicker { color: #141414 !important; margin: 0 0 6px; }
+.nt-q { margin: 0 auto; }
+.pjump { justify-content: center; }
+.pjump button, .chips button, .chip { border: 2px solid #141414; border-radius: 0; color: #141414; }
+.pjump button:hover, .chips button:hover { background: var(--pencil); }
+@media (max-width: 720px) { .finding .ftext, .finding .ftext p { text-align: left; } }
+.finding, .pl-topic, [id^="f-"], [id^="t-"] { scroll-margin-top: calc(var(--topbar-h, 60px) + 70px); }
+
+/* ---- home: first screen with the district map */
+.opening.hero { padding: 28px 0 36px; text-align: left; }
+.hero-grid { max-width: 1280px; display: grid; grid-template-columns: minmax(260px, 310px) minmax(0, 1fr) minmax(250px, 300px); gap: 28px 36px; align-items: start; }
+.opening.hero .hero-l h1 { font-size: clamp(28px, 2.5vw, 36px); line-height: 1.05; margin: 0 0 14px; max-width: none; text-align: left; }
+.opening.hero .hero-intro > p { font-size: 15.5px; line-height: 1.5; margin: 0; max-width: none; text-align: left; }
+.hero-l .pick { margin: 18px 0 0; flex-direction: column; align-items: stretch; gap: 8px; padding: 12px; }
+.hero-l .pick select { width: 100%; max-width: none; }
+.hero-stat { margin-top: 20px; border-top: 3px solid #141414; padding-top: 12px; }
+.hs-k { margin: 0 0 6px; font: 600 12px "IBM Plex Mono", monospace; text-transform: uppercase; letter-spacing: .06em; color: var(--ink-2); line-height: 1.4; }
+.hs-n { margin: 0; display: flex; align-items: baseline; gap: 10px; }
+.hs-n b { font: 900 40px/1.1 var(--head); color: #141414; font-variant-numeric: tabular-nums; }
+.hs-n span { font-weight: 600; color: var(--ink-2); }
+.hs-s b { font-size: 30px; color: #c62f25; }
+.hs-note { margin: 12px 0 0; font-size: 13px; line-height: 1.45; color: var(--ink-2); text-align: left; }
+.hs-go { display: inline-block; margin-top: 8px; font-weight: 600; color: #141414; text-decoration: underline; text-decoration-color: #c8c8c8; text-decoration-thickness: 3px; text-underline-offset: 3px; }
+.hero-go { display: flex; gap: 8px; margin-top: 20px; flex-wrap: wrap; }
+.hero-go a { flex: 1; text-align: center; padding: 9px 10px; border: 2px solid #141414; color: #141414; font: 600 13px "IBM Plex Mono", monospace; text-transform: uppercase; text-decoration: none; }
+.hero-go a:hover { background: var(--pencil); }
+.hero-m { text-align: center; min-width: 0; }
+.hero-m .tabs { display: inline-flex; flex-wrap: wrap; justify-content: center; }
+.hero-m .tabs button { font: 600 12.5px "IBM Plex Mono", monospace; text-transform: uppercase; letter-spacing: .04em; padding: 6px 10px; }
+/* room for a two-line title, so the key and the map stay put when the topic changes */
+.hero-q { margin: 14px auto 8px; font: 800 18px/1.25 var(--head); color: #141414; max-width: 40ch; min-height: 2.5em; display: flex; align-items: flex-end; justify-content: center; }
+.hero-m .map-legend { justify-content: center; }
+/* the map never grows taller than the screen: below the sticky header, the tabs, key, map and caption fit in one view */
+.hero-map { margin: 6px auto 0; max-width: max(320px, calc((100vh - 330px) / 1.08)); }
+.hero-map svg { display: block; width: 100%; height: auto; }
+.hm-d { stroke: #fff; stroke-width: .25; cursor: pointer; }
+.hm-d:hover { stroke: #141414; stroke-width: 1.2; }
+.hm-s path { fill: none; stroke: #141414; stroke-width: .7; pointer-events: none; }
+.hm-hi { fill: none; stroke: #141414; stroke-width: 2.6; pointer-events: none; }
+.hm-load { padding: 120px 0; color: var(--ink-3); }
+.opening.hero .hero-src { margin: 6px auto 0; font-size: 11px; line-height: 1.45; color: var(--ink-3); max-width: 60ch; }
+.hr-head { display: flex; align-items: center; justify-content: space-between; border-bottom: 3px solid #141414; padding-bottom: 8px; }
+.hr-head b { font: 900 20px var(--head); }
+.hr-head .tabs button { font-size: 12.5px; padding: 4px 8px; }
+.hr-head .tabs button[aria-pressed="true"] { background: var(--pencil); color: #141414; }
+.hlist { list-style: none; margin: 0; padding: 0; }
+.hlist li { display: grid; grid-template-columns: 20px minmax(0, 1fr) 64px 56px; gap: 8px; align-items: center; padding: 4px 2px; border-bottom: 1px solid var(--rule-2); font-size: 13.5px; }
+.hlist li:hover { background: #fff8dc; }
+.hlist li.me { background: #fde9e7; }
+.hl-n { font: 500 11.5px "IBM Plex Mono", monospace; color: var(--ink-3); text-align: right; }
+.hlist a { color: #141414; font-weight: 600; text-decoration: none; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.hlist a:hover { text-decoration: underline; }
+.hl-t { position: relative; height: 10px; }
+.hl-b { position: absolute; top: 0; bottom: 0; outline: 1px solid rgba(0, 0, 0, .25); outline-offset: -1px; }
+.hl-v { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+.hmore { margin-top: 8px; width: 100%; padding: 7px; border: 2px solid #141414; background: #fff; font: 600 13px var(--body); cursor: pointer; }
+.hmore:hover { background: var(--pencil); }
+.hrank { display: block; margin-top: 12px; font-weight: 600; color: #141414; text-decoration: underline; text-decoration-color: #c8c8c8; text-decoration-thickness: 3px; text-underline-offset: 3px; }
+@media (max-width: 1100px) {
+  .hero-grid { grid-template-columns: minmax(0, 1fr) minmax(240px, 300px); }
+  .hero-l { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 0 32px; }
+  .hero-intro { grid-column: 1; grid-row: 1 / span 3; } .hero-l #hpick, .hero-l .hero-stat, .hero-l .hero-go { grid-column: 2; }
+  .hero-l #hpick { grid-row: 1; } .hero-l .hero-stat { grid-row: 2; margin-top: 12px; } .hero-l .hero-go { grid-row: 3; }
+}
+@media (max-width: 720px) {
+  .hero-grid, .hero-l { grid-template-columns: minmax(0, 1fr); }
+  .hero-l #hpick, .hero-l .hero-stat, .hero-l .hero-go, .hero-intro { grid-column: 1; grid-row: auto; }
+  .opening.hero { padding-top: 22px; }
+  /* phone: the map straight after the opening words, then the state picker and figure, then the list */
+  .hero-l, .hero-intro { display: contents; }
+  .hero-intro h1 { order: 1; } .hero-intro > p { order: 2; } .hero-m { order: 3; } .hero-l #hpick { order: 4; } .hero-l .hero-stat { order: 5; }
+  .hero-l .hero-go { order: 6; } .hero-r { order: 7; }
+  .hero-grid { row-gap: 18px; }
+  .opening.hero .hero-l h1 { margin: 0; }
+  .hero-l .pick, .hero-stat, .hero-go { margin-top: 0; }
+  .hero-q { font-size: 16px; margin-top: 10px; }
+  .hero-m .map-legend { gap: 4px 3px; font-size: 10.5px; }
+  .hero-m .map-legend .bin { min-width: 0; flex: 1 1 0; max-width: 72px; }
+  .hero-m .map-legend .bin i { width: auto; }
+  .hero-m .map-legend .bin span { padding-right: 0; }
+  .opening.hero .hero-src { font-size: 11px; text-align: left; }
+}
+
+/* map keys everywhere: the colour steps on one row, the greys (not ranked, no data) on a row of their own below */
+.map-legend .brk { flex-basis: 100%; height: 0; }
+.map-legend .na { margin-left: 0; margin-right: 14px; margin-top: 2px; }
+.map-legend .na i { background: #ececec; border: 1px solid #d0d0d0; border-radius: 0; }
+.hero-m .map-legend .na { margin: 2px 7px 0; }
+
+/* licence credit for the map outlines, under every map */
+.map-credit { margin: 4px 0 0; font-size: 10.5px; color: var(--ink-3); text-align: right; }
+
+/* running text reads left-aligned inside the centred column; headings, kickers and the home map labels stay centred */
+.opening p:not(.hero-q):not(.hero-src):not(.kicker), .section .lede, .section > .wrap > p:not(.kicker),
+.finding .ftext, .finding .ftext p, .rk-head p { text-align: left; }
+
+/* small states and UTs: shown, not ranked */
+.hl-small, .rk-v i { display: block; font-style: normal; font: 500 11px "IBM Plex Mono", monospace; color: var(--ink-2); white-space: nowrap; }
+
+/* the line under every scatter in the explorer */
+.scatter-caveat { margin: 6px 0 0; font-size: 13px; color: var(--ink-2); text-align: left; }
+
+
+/* ================================================================================================================
+   THE SITE HEADER AND FOOTER: one of each, written into every page from web/tools/layout/ by web/tools/build_layout.py.
+   One sticky header of the same height on every page, at every scroll position: the pencil strip, a row with the
+   place chip (left), the logo (centre) and search (right), and the topic nav. Nothing else sticks to the top.
+   The header and footer sit in the same frame (--frame) on every page, whatever the width of the page's content.
+   ================================================================================================================ */
+:root { --frame: 1160px; }
+.topbar { position: sticky; top: 0; z-index: 30; background: #fff; border-bottom: 3px solid #141414; backdrop-filter: none; }
+.topbar .pencil { height: 10px; border-bottom-width: 2px; }
+.topbar .wrap, footer.site-foot .wrap { max-width: var(--frame); }
+.tb-row { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 12px; height: 64px; }
+.tb-row .brand { grid-column: 2; }
+.brand img { height: 44px; width: auto; display: block; }
+.place-chip { grid-column: 1; justify-self: start; position: static; max-width: 100%; overflow: hidden; border: 2px solid #141414; border-radius: 0; background: var(--pencil); }
+.place-chip a { overflow: hidden; text-overflow: ellipsis; }
+.search-btn { grid-column: 3; justify-self: end; position: static; width: 38px; height: 38px; justify-content: center; padding: 0; border: 2px solid #141414; border-radius: 0; background: #fff; color: #141414; }
+.tb-nav { height: 40px; display: flex; align-items: center; }
+.nav { display: flex; gap: 2px; margin: 0 auto; max-width: 100%; overflow-x: auto; scrollbar-width: none; }
+.nav a { padding: 7px 10px; line-height: 1; }
+.placebar, .cbar { position: relative; top: auto; }
+.finding, .pl-topic, [id^="f-"], [id^="t-"], #explore { scroll-margin-top: calc(var(--topbar-h, 120px) + 16px); }
+@media (max-width: 720px) {
+  .tb-row { grid-template-columns: auto 1fr auto; height: 54px; }
+  .tb-row .brand { grid-column: 1; grid-row: 1; }
+  .brand img { height: 34px; }
+  .place-chip { grid-column: 2; grid-row: 1; justify-self: end; font-size: 12.5px; padding: 2px 2px 2px 8px; }
+  .place-chip a { display: inline-block; max-width: 34vw; white-space: nowrap; }
+  .place-chip .pc-k { display: none; }
+  .search-btn { grid-column: 3; grid-row: 1; width: 34px; height: 34px; }
+  .tb-nav { height: 38px; }
+  .nav { margin: 0 -10px; width: calc(100% + 20px); }
+}

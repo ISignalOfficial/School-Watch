@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Enrolment · School Watch</title>
+<meta name="description" content="How many children are enrolled, at which level, in which schools and in which medium, and which children are where. UDISE+ school-level data, 2018-19 to 2024-25.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/pencil.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+</head>
+<body class="topic-page">
+<!-- site header: web/tools/layout/header.html -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="pencil" aria-hidden="true"></div>
+  <div class="wrap tb-row">
+    <span class="place-chip" hidden></span>
+    <a class="brand" href="index.html" aria-label="School Watch by ISignal, home"><img src="assets/logo.webp" alt="School Watch by ISignal" width="244" height="50"></a>
+    <button type="button" class="search-btn" aria-haspopup="dialog" aria-label="Search questions, states and districts"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <div class="wrap tb-nav">
+    <nav class="nav" aria-label="Topics">
+      <a href="schools.html">Schools</a>
+      <a href="enrolment.html" aria-current="page">Enrolment</a>
+      <a href="teachers.html">Teachers</a>
+      <a href="infrastructure.html">Infrastructure</a>
+      <a href="progression.html">Progression</a>
+      <a href="place.html">Places</a>
+      <a href="compare.html">Compare</a>
+      <a href="rankings.html">Rankings</a>
+    </nav>
+  </div>
+</header>
+<!-- /site header -->
+
+<main id="main">
+  <div class="opening topic-open">
+    <div class="wrap">
+      <p class="kicker">Enrolment</p>
+      <h1>How many children are in school, and which schools they are in</h1>
+      <p>This page follows every child in the records of the Unified District Information System for Education Plus (UDISE+), 2018-19 to 2024-25, through <span class="q-count">ten</span> questions that run from the total to the schools children are in and who the children are, and the explorer at the end opens any of them for any state or district.</p>
+      <ol id="toc" class="toc"></ol>
+    </div>
+  </div>
+  <div class="placebar">
+    <div class="wrap">
+      <label for="place">Place</label>
+      <select id="place"><option value="india">India</option></select>
+      <span class="hint">Findings follow the place where the data allow</span>
+      <a href="#explore" class="jump">Explore</a>
+    </div>
+  </div>
+  <div id="findings"><div class="wrap"><p class="note">Loading…</p></div></div>
+  <section id="explore" class="section explore"></section>
+</main>
+
+<!-- site footer: web/tools/layout/footer.html -->
+<footer class="site-foot">
+  <div class="wrap foot-top">
+    <div class="foot-by"><img src="assets/isignal.webp" alt="ISignal" width="172" height="43"><span>School Watch is a project by ISignal</span></div>
+    <nav class="foot-nav" aria-label="Site"><a href="index.html" data-keep-place>Home</a><a href="place.html" data-keep-place>Places</a><a href="compare.html" data-keep-place>Compare</a><a href="rankings.html" data-keep-place>Rankings</a></nav>
+    <p class="foot-c">© 2026 ISignal</p>
+  </div>
+  <div class="wrap foot-notes">
+    <p><b>Source:</b> Unified District Information System for Education Plus (UDISE+), school-level data, Ministry of Education, 2018-19 to 2024-25. <b>Note:</b> 2025-26 figures are from the UDISE+ 2025-26 report, not the school-level data, which is not yet released for that year. <b>States and districts:</b> every year has the same 36 states and union territories. Dadra and Nagar Haveli and Daman and Diu are counted as one union territory in every year, and in 2018-19, when Leh and Kargil were still reported under Jammu and Kashmir, their schools are counted in Ladakh, using the state each school reports in later years. Districts are 2024-25 districts; where a district was split after 2018-19, its parts are added together as one unit in every year. Analysis: School Watch by ISignal.</p>
+  </div>
+</footer>
+<!-- /site footer -->
+<script type="module" src="js/pencil-theme.js"></script>
+<script type="module" src="js/pages/enrolment.js"></script>
+</body>
+</html>
